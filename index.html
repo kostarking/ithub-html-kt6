@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .car {
+        position: absolute;
+        width: 200px;
+        height: 150px;
+        left: 50px;
+        bottom: 225px;
+        /* border: 1px dashed black; */
+        animation-name: drive;
+        animation-duration: 12s;
+        animation-delay: 2s;
+        animation-direction: alternate;
+        animation-iteration-count: infinite;
+        animation-timing-function: ease-in-out;
+        animation-fill-mode: both;
+      }
+      @keyframes drive {
+        from {
+          left: 50px;
+        }
+        to {
+          left: calc(100% - 250px);
+        }
+      }
+      .kuzov {
+        position: absolute;
+        width: 150px;
+        height: 50px;
+        background-color: red;
+        border-radius: 7px 10px 5px 5px;
+        bottom: 15px;
+        left: 25px;
+      }
+      .wheel {
+        width: 30px;
+        height: 30px;
+        background-color: black;
+        border-radius: 50%;
+        position: absolute;
+        bottom: -15px;
+      }
+      .wheel1 {
+        left: 20px;
+      }
+      .wheel2 {
+        right: 20px;
+      }
+      .window {
+        width: 20px;
+        height: 20px;
+        background-color: grey;
+        border-radius: 3px;
+        position: absolute;
+        bottom: 25px;
+      }
+      .window1 {
+        left: 5px;
+      }
+      .window2 {
+        left: 30px;
+      }
+      .window3 {
+        left: 55px;
+      }
+      .window4 {
+        left: 80px;
+      }
+      .window5 {
+        left: 105px;
+      }
+      .window6 {
+        left: 120px;
+      }
+
+      .grass {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        height: 50%;
+        background: green;
+      }
+      .road {
+        position: absolute;
+        bottom: 200px;
+        width: 100%;
+        height: 90px;
+        background: rgb(59, 59, 59);
+      }
+      .sky {
+        position: absolute;
+        top: 0;
+        width: 100%;
+        height: 50%;
+        background: rgb(48, 131, 255);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="grass"></div>
+    <div class="road"></div>
+    <div class="sky"></div>
+    <div class="car">
+      <div class="kuzov">
+        <div class="wheel2 wheel"></div>
+        <div class="wheel1 wheel"></div>
+        <div class="window1 window"></div>
+        <div class="window2 window"></div>
+        <div class="window3 window"></div>
+        <div class="window4 window"></div>
+        <div class="window5 window"></div>
+        <div class="window6 window"></div>
+      </div>
+    </div>
+  </body>
+</html>
